@@ -84,3 +84,9 @@ These skills encode those patterns into reusable instructions for any AI agent.
 ## License
 
 MIT
+
+## A task to try
+
+Turn a ten-minute product update into a talk with one audience decision. Choose the supporting evidence before drafting slides.
+
+Open [talk-structure](skills/talk-structure/SKILL.md).
